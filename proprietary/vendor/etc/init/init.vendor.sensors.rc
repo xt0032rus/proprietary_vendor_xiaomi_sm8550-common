@@ -31,7 +31,6 @@
 
 on early-boot
 
-    exec_background u:r:vendor_qti_init_shell_bg:s0 -- /vendor/bin/init.qti.write.sh /sys/kernel/boot_slpi/boot 1
 
     chown system system /mnt/vendor/persist/sensors
     chmod 0775 /mnt/vendor/persist/sensors
